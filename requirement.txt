@@ -1,0 +1,9 @@
+tensorflow
+transformers
+datasets
+diffusers
+accelerate
+gradio
+tensorflow-datasets
+beautifulsoup4
+requests
